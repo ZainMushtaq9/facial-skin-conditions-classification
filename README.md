@@ -46,3 +46,9 @@ The dataset files stay OUT of the repo: about 2.83 GB of images, far over the 25
 ## How to run
 
 Open the notebook and run all cells. It needs the dataset in `data/` (see above) and the usual scientific Python stack (numpy, pandas, scikit-learn, matplotlib, Pillow, scikit-image). The published run took 45 minutes 38 seconds, most of it the duplicate hashing and the feature extraction (403.7 seconds for 8,355 images). Expected headline: SVM RBF C=10 test accuracy 0.8555 (n = 533), CV 0.8582 ± 0.0053, macro-F1 0.8262, demo 2 of 3.
+
+---
+
+**Author:** Muhammad Zain Mushtaq — AI/ML Engineer & Data Scientist, Multan, Pakistan
+
+**Portfolio:** [zainmushtaq9.github.io](https://zainmushtaq9.github.io/) · **Project page:** [Facial Skin Conditions Classification](https://zainmushtaq9.github.io/projects/facial-skin-conditions-classification.html) · **LinkedIn:** [Muhammad Zain Mushtaq](https://www.linkedin.com/in/muhammad-zain-mushtaq-ab54871b2)
